@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CHILLI CHOPPER | The Primal Flame</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Plus+Jakarta+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              base: '#0A0A0A',
+              surface: '#121212',
+              accent: '#D25353',
+              ivory: '#FAF3E1',
+              rose: '#EA7B7B',
+              muted: '#666666',
+            },
+            fontFamily: {
+              heading: ['Playfair Display', 'serif'],
+              body: ['Plus Jakarta Sans', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0A0A0A;
+        color: #EA7B7B;
+        overflow-x: hidden;
+      }
+
+      .btn-1:hover{
+        transform: scale(1.1);
+
+      }
+
+#home p.text-rose {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+}
+
+.aura-glow {
+    position: relative;
+    transition: all 0.4s ease-in-out !important;
+    box-shadow: 0 0 10px rgba(210, 83, 83, 0.2);
+}
+
+.aura-glow:hover {
+    transform: scale(1.1) translateY(-2px) !important;
+    background-color: #e06363 !important; 
+    box-shadow: 
+        0 0 20px rgba(210, 83, 83, 0.6), 
+        0 0 40px rgba(210, 83, 83, 0.4) !important;
+    cursor: pointer;
+}
+
+#home .flex.gap-6 {
+    justify-content: center !important;
+    width: 100%;
+}
+
+/* Download Menu Button (m-btn) Glow Effect */
+.m-btn {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 0 10px rgba(210, 83, 83, 0.1);
+}
+
+.m-btn:hover {
+    transform: translateY(-3px) !important;
+    background-color: #D25353 !important; /* Button solid red ho jayega */
+    color: #FAF3E1 !important; /* Text Ivory ho jayega */
+    box-shadow: 
+        0 0 25px rgba(210, 83, 83, 0.5), 
+        0 0 50px rgba(210, 83, 83, 0.2) !important;
+}
+
+/* Hover par icon thoda niche bounce karega (Download feel) */
+.m-btn:hover svg {
+    transform: translateY(3px);
+    transition: transform 0.3s ease;
+}
+
+.menu-row {
+    border-bottom: 1px solid rgba(234, 123, 123, 0.05);
+}
+
+.menu-row:last-child {
+    border-bottom: none;
+}
+      .pill-button {
+        border-radius: 9999px !important;
+        transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+      }
+      .glass-nav {
+        background: rgba(10, 10, 10, 0.85);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(210, 83, 83, 0.1);
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 60px;
+        align-items: center;
+      }
+      @media (max-width: 1024px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+      }
+      .menu-row:hover .price {
+        color: #D25353;
+        transform: scale(1.1);
+      }
+
+      /* Saare Lucide Icons ke liye Global Hover Effect */
+svg.lucide {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    cursor: pointer;
+}
+
+svg.lucide:hover {
+    transform: scale(1.3) rotate(5deg) !important; /* Scale aur halka sa rotation */
+    color: #D25353 !important; /* Accent color (Red) */
+    filter: drop-shadow(0 0 8px rgba(210, 83, 83, 0.8)) !important; /* Premium Glow */
+}
+
+/* Footer ke social icons ke liye thoda extra glow */
+footer svg.lucide:hover {
+    filter: drop-shadow(0 0 12px rgba(210, 83, 83, 1)) !important;
+}
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
